@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/vervegroup/hybid-ios-spm-sdk.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPVerveAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-HyBid/releases/download/15.18.0/TPVerveAdapter-15.18.0.xcframework.zip",
-            checksum: "bcf321aee15ec72eb6198edd520ed6e02c1f5ded0e259c7afb5076a13228438f"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-HyBid/releases/download/15.19.0/TPVerveAdapter-15.19.0.xcframework.zip",
+            checksum: "f257d7f14735e8155c0d53913bed86c3159adf28129fbc14b3cf5c2ae867412e"
         ),
     ]
 )
